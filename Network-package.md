@@ -63,6 +63,7 @@ func (m *Move) Unpack(pr *barrel.Processor) {
 ```
 
 Okay, we figured out with describe of packet
+
 Now we must add this packet to a general `network.go` file
 
 There are you can find a code like in `NetNetwork()` method:
